@@ -1,0 +1,8 @@
+# SNUC Hacks DNS record configuration
+
+name: hacks
+type: CNAME
+content: 9e45004255083ce4.vercel-dns-017.com.
+ttl: 3600
+proxied: false
+description: CNAME record for the hacks subdomain
